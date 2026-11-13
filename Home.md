@@ -8,7 +8,6 @@ Guides and snippets for customising Firefox CSS themes and browser configuration
 - [Compatibility with Third-Party CSS Themes](#compatibility-with-third-party-css-themes)
 - [Title Bar Buttons on Linux with GTK Theme](#title-bar-buttons-on-linux-with-gtk-theme)
 
----
 
 ## How to Apply Custom CSS
 
