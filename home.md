@@ -4,9 +4,9 @@ Welcome to the Adaptive Tab Bar Colour (ATBC) manual.
 
 ## Quick Links
 
-→ [User Manual](User-Manual)  
-→ [Customisation Guide](Customisation-Guide)  
-→ [Privacy Policy](Privacy-Policy)
+→ [User Manual](user-manual)  
+→ [Customisation Guide](customisation-guide)  
+→ [Privacy Policy](privacy-policy)
 
 ## Installation
 
