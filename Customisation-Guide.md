@@ -1,5 +1,3 @@
-# Customisation Guide
-
 Guides and snippets for customising Firefox CSS themes and browser configuration when using Adaptive Tab Bar Colour.
 
 - [How to Apply Custom CSS](#how-to-apply-custom-css)
