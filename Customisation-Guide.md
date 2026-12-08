@@ -1,15 +1,12 @@
 Guides and snippets for customising Firefox CSS themes and browser configuration when using Adaptive Tab Bar Colour.
 
-- [How to Apply Custom CSS](#how-to-apply-custom-css)
-- [Customising Colour Transitions](#customising-colour-transitions)
-- [Adaptive Context Menus](#adaptive-context-menus)
-- [Compatibility with Third-Party CSS Themes](#compatibility-with-third-party-css-themes)
-- [Title Bar Buttons on Linux with GTK Theme](#title-bar-buttons-on-linux-with-gtk-theme)
+⤷ [Customising Colour Transitions](#customising-colour-transitions)  
+⤷ [Adaptive Context Menus](#adaptive-context-menus)  
+⤷ [Compatibility with Third-Party CSS Themes](#compatibility-with-third-party-css-themes)  
+⤷ [Title Bar Buttons on Linux with GTK Theme](#title-bar-buttons-on-linux-with-gtk-theme)
 
-
-## How to Apply Custom CSS
-
-To apply custom CSS rules (`userChrome.css`) to Firefox:
+<details>
+<summary>How to Apply Custom CSS</summary>
 
 1. Open `about:config` in the address bar and press Enter.
 2. Search for `toolkit.legacyUserProfileCustomizations.stylesheets` and set it to `true`.
@@ -19,6 +16,8 @@ To apply custom CSS rules (`userChrome.css`) to Firefox:
 6. Inside the `chrome` folder, create a text file named `userChrome.css`.
 7. Paste your custom CSS rules into `userChrome.css` and save the file.
 8. Restart Firefox.
+
+</details>
 
 ## Customising Colour Transitions
 
